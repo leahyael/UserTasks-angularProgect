@@ -1,0 +1,45 @@
+<div>
+<form [formGroup]="AddUserForm" (ngSubmit)="onsubmitform()">
+<div class="form-group">
+<label for="name">Name</label>
+<input type="text" id="name" name="name" formControlName="name">
+</div>
+@if(AddUserForm.get("name")?.touched && AddUserForm.get("name")?.invalid) {
+    <p class="error">Name is required</p>
+}
+
+<div class="form-group">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" formControlName="email">
+</div>
+@if(AddUserForm.get("email")?.touched && AddUserForm.get("email")?.invalid) {
+    @if(AddUserForm.get("email")?.errors?.["required"]){
+    <p class="error">Email is required</p>
+    }
+     @if(AddUserForm.get("email")?.errors?.["email"]){
+    <p class="error">Email must contain @</p>}
+
+}
+
+
+<div class="form-group">
+<label>Password</label>
+<input type="password" id="password" name="password" formControlName="password">
+</div>
+
+<div class="form-group">
+<label for="confirmpassword">Confirmpassword</label>
+<input type="password" id="ConfirmPassword" name="password" formControlName="confirmpassword">
+</div>
+@if(AddUserForm.hasError("mismatchpassword") && AddUserForm.touched){
+    <p class="error">Passwords do not match</p>
+}
+
+<div class="form-group">
+<label for="form-actions"></label>
+<button type="submit" >Add user</button>
+<button type="button"(click)="onCancel()">cancel</button>
+
+</div>
+</form>
+</div>

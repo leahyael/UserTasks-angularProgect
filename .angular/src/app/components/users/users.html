@@ -1,0 +1,12 @@
+
+<button (click)="onclick()">
+    <img [src]="user().avatar" alt="user photo">
+    <p>{{ user().name }}</p>
+</button>
+
+@if(showForm()) {
+  <app-add-new-user 
+    (cancel)="handleCancel()" 
+    (userAdded)="onUserWasAdded($event)">
+  </app-add-new-user>
+}

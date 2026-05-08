@@ -1,0 +1,27 @@
+<p>Add a new task!</p>
+<div>
+    <form #myform="ngForm" (ngSubmit)="onsubmit(myform)">
+        <p>
+            <label for="title">Title</label>
+        <input name="title" type="text" id="title" required #titleref="ngModel" [(ngModel)]="title">
+        </p>
+        @if(titleref.invalid&&titleref.touched){
+            <p class="erorr-massage">Title is required</p>
+        }
+
+        <p>
+            <label for="summary">Summary</label>
+        <input name="summary" type="textarea" id="summary" rows="5" [minlength]="30" [maxlength]="50" [(ngModel)]="summary">
+        </p>
+        <p>
+            <label for="due-date">Due Date</label>
+        <input name="dueDate" type="date" id="dueDate" ([ngModel)]="dueDate" >
+        </p>
+        <p>
+        <button type="submit" [disabled]="myform.invalid">create</button>
+        <button type="button" (click)="onCancel()" >cancel</button>
+        <button type="button" (click)="myform.reset()">reset</button>
+        </p>
+    </form>
+            
+</div>

@@ -1,0 +1,11 @@
+input.ng-invalid{
+    border-color: red;
+}
+input.ng-valid.ng-touched{
+    border-color: rgb(14, 216, 14);
+}
+.error-messages{
+    color: red;
+    font-size: 0.75rem;
+    margin-top: 0.25rem;
+}

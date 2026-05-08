@@ -1,0 +1,22 @@
+<app-header></app-header>
+<hr>
+<main>
+
+<ul>
+  @for(u of fakedata;track u.id){
+<li><app-users 
+  [user]="u"
+  (select)="handleSelection($event)">
+</app-users></li>}
+
+</ul>
+@if(selecteduser()?.name){
+<app-tasks [username]="selecteduser()!.name" [userid]="selecteduser()!.id"></app-tasks>}
+@else{<p>please select a user to view his tasks</p>}
+</main>
+<button (click)="onAddUserClick()">Add User</button>
+<app-users [user]="{id: 0, name: '', avatar: ''}" [showForm]="isAdding" (closeForm)="onClose()" 
+(userForward)="onAddUser($event)"></app-users>
+
+
+  
