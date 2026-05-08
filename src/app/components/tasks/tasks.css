@@ -1,0 +1,48 @@
+.tasks-header {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.tasks-header h2 {
+  color: #0066cc;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-shadow: 0 1px 2px rgba(0, 102, 204, 0.1);
+}
+
+.add-task-btn {
+  display: block;
+  margin: 0 auto 15px;
+  background-color: #0066cc;
+  color: white;
+  border: 2px solid #004499;
+  padding: 10px 20px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+
+.add-task-btn:hover {
+  background-color: #004499;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 102, 204, 0.3);
+}
+
+.tasks-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.tasks-list li {
+  margin-bottom: 10px;
+}
+
+.no-user-message {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  padding: 40px;
+}

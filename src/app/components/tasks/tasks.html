@@ -1,0 +1,16 @@
+<div class="tasks-header">
+  <h2>{{username()}}'s tasks</h2>
+  <button class="add-task-btn" (click)="onclickaddtask()">Add task</button>
+</div>
+
+<div>
+<ul class="tasks-list">
+    @for(t of usertasks(); track t.id){
+        <li><app-task [task]="t" (taskcompleted)="ontaskcompleted($event)"></app-task></li>
+    }
+</ul>
+</div>
+
+@if(shouldshowaddtaskform()){
+<app-new-task  (addnewtask)="onaddnewtask($event)"  (cancel)="onclickcancel()" ></app-new-task>
+}

@@ -1,0 +1,75 @@
+<div class="add-user-form">
+<form [formGroup]="AddUserForm" (ngSubmit)="onsubmitform()">
+<div class="form-group">
+<label for="name">Name</label>
+<input type="text" id="name" name="name" formControlName="name">
+</div>
+@if(AddUserForm.get("name")?.touched && AddUserForm.get("name")?.invalid) {
+    <p class="error">Name is required</p>
+}
+
+<div class="form-group">
+<label for="email">Email</label>
+<input type="email" id="email" name="email" formControlName="email">
+</div>
+@if(AddUserForm.get("email")?.touched && AddUserForm.get("email")?.invalid) {
+    @if(AddUserForm.get("email")?.errors?.["required"]){
+    <p class="error">Email is required</p>
+    }
+     @if(AddUserForm.get("email")?.errors?.["email"]){
+    <p class="error">Email must contain @</p>}
+
+}
+
+<div class="form-group">
+<label>Password</label>
+<input type="password" id="password" name="password" formControlName="password">
+</div>
+@if(AddUserForm.get("password")?.touched && AddUserForm.get("password")?.invalid) {
+  @if(AddUserForm.get("password")?.errors?.["required"]){
+    <p class="error">Password is required</p>
+  }
+  @if(AddUserForm.get("password")?.errors?.["minlength"]){
+    <p class="error">Password must be at least 8 characters</p>
+  }
+}
+
+<div class="form-group">
+<label for="confirmpassword">Confirm Password</label>
+<input type="password" id="ConfirmPassword" name="password" formControlName="confirmpassword">
+</div>
+@if(AddUserForm.get("confirmpassword")?.touched && AddUserForm.get("confirmpassword")?.invalid) {
+  <p class="error">Confirm password is required</p>
+}
+@if(AddUserForm.hasError("mismatchpassword") && AddUserForm.touched){
+    <p class="error">Passwords do not match</p>
+}
+<div class="userchoice" formGroupName="settings" class="settings-section">
+  <h3 class="settings">User Settings</h3>
+  <label class="label">
+    <input type="checkbox" formControlName="notifications"> Receive Notifications
+  </label>
+  <br>
+  <label class="label">
+    <input class="userchoice" type="checkbox" formControlName="isPublic"> Public Profile
+  </label>
+</div>
+
+<div class="userchoice" formArrayName="usertype">
+    <h3 class="settings">User Type</h3>
+@for(user of usertypes; track $index ){
+  <label class="label">
+<input type="checkbox" [formControlName]="$index">
+   {{user}}
+  </label>
+}
+</div>
+
+<div class="form-group">
+<label for="form-actions"></label>
+<button class="form-btn" type="submit" >Add user</button>
+<button class="form-btn" type="button"(click)="onCancel()">cancel</button>
+
+</div>
+</form>
+</div>

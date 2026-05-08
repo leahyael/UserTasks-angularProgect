@@ -1,0 +1,48 @@
+.task-item {
+  background-color: #e6f3ff; 
+  border: 2px solid #0066cc; 
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.task-item:hover {
+  background-color: #cce7ff; 
+  border-color: #004499;
+}
+
+.task-title {
+  color: #0066cc;
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+.task-summary {
+  color: #333;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+.task-due-date {
+  color: #666;
+  font-size: 12px;
+  font-style: italic;
+}
+
+.complete-btn {
+  background-color: #28a745;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+.complete-btn:hover {
+  transform: translateY(-1px);
+}

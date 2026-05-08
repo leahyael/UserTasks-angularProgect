@@ -1,0 +1,100 @@
+body {
+  background-color: #f0f8ff; 
+  box-sizing: border-box; 
+  text-shadow: 0 1px 2px rgba(0, 102, 204, 0.1);
+  min-height: 100vh;
+  height: 100vh;
+  overflow: hidden; 
+  color: #0066cc; 
+  overflow: hidden;
+}
+
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: row;
+  gap: 20px;
+  overflow: hidden;
+  padding: 20px;
+  align-items: stretch;
+}
+
+.users-section {
+  flex: 0 0 340px;
+  overflow-y: auto;
+  padding: 20px;
+  background-color: white;
+  border: 2px solid #0066cc;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(0, 102, 204, 0.08);
+  min-height: calc(100vh - 340px);
+  margin-left: auto;
+}
+
+.tasks-section {
+  flex: 1;
+  overflow-y: auto;
+  padding: 20px;
+  background-color: white;
+  border: 2px solid #0066cc;
+  border-radius: 18px;
+  box-shadow: 0 10px 24px rgba(0, 102, 204, 0.08);
+  min-height: calc(100vh - 340px);
+}
+
+
+h1, h2, h3 {
+  color: #0066cc; 
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 15px;
+  text-shadow: 0 1px 2px rgba(0, 102, 204, 0.1);
+}
+
+.add-user-btn {
+  display: block;
+  margin: 10px auto;
+  background-color: #0066cc;
+  color: white;
+  border: 2px solid #004499;
+  padding: 10px 30px;
+  border-radius: 50px; 
+  cursor: pointer;
+  font-size: 16px;
+}
+
+
+.no-user-message {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  padding: 40px;
+  background-color: #e6f3ff;
+  border-radius: 12px;
+  margin: 20px;
+}
+.back-btn{
+  display: inline-block;
+  margin: 10px 0;
+  background-color: #0066cc;
+  color: white;
+  border: 2px solid #004499;
+  padding: 6px 16px;
+  border-radius: 50px; 
+  cursor: pointer;
+  font-size: 14px; 
+ transition: background-color 0.3s; 
+
+}
+
+.back-btn:hover {
+  background-color: #004499;
+}
+  

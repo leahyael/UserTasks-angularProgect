@@ -1,0 +1,92 @@
+.add-user-form {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background-color: #f0f8ff; 
+  border: 3px solid #0066cc; 
+  border-radius: 20px; 
+  padding: 24px;
+  box-shadow: 0 0 20px rgba(0, 102, 204, 0.3);
+  z-index: 1000;
+  min-width: 340px;
+  max-width: 360px;
+}
+
+.form-btn {
+  background-color: #0066cc;
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 50px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  margin: 5px;
+  font-size: 16px;
+}
+
+.form-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0, 102, 204, 0.2);
+}
+
+.form-avatar-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 18px;
+}
+
+.form-avatar {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  border: 3px solid #0066cc;
+  object-fit: cover;
+  background-color: white;
+}
+
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  color: #0066cc;
+  font-weight: bold;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border: 2px solid #cce7ff;
+  border-radius: 4px;
+}
+
+.form-group input:focus {
+  border-color: #0066cc;
+  outline: none;
+}
+
+
+.error {
+  color: #cc0000; 
+  box-sizing: border-box;
+  margin-top: 5px;
+  font-weight: bold;
+}
+
+.userchoice {
+  accent-color: #0066cc; 
+  cursor: pointer;
+}
+
+.label {
+  color: #0066cc;
+  font-weight: bold;
+  cursor: pointer;
+  margin-right: 8px; 
+}
+.settings{
+  font-size: 20px;
+  color:#0066cc ;
+}

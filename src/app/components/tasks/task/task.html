@@ -1,0 +1,6 @@
+<div class="task-item" (click)="onclickcompletetask()">
+    <div class="task-title">{{task().title}}</div>
+    <div class="task-summary">{{task().summary}}</div>
+    <div class="task-due-date"><strong>Due:</strong> {{task().dueDate | date:'mediumDate'}}</div>
+    <button class="complete-btn" (click)="onclickcompletetask()">Mark as complete</button>
+</div>
